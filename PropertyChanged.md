@@ -2,3 +2,9 @@ WPF is heavily based on the `PropertyChanged` event. All MvvmUtil classes regard
 
 ## `IRaisePropertyChanged`
 The `IRaisePropertyChanged` interface works as a counterpart to the existing `INotifyPropertyChanged` interface.
+
+## `ItemObservableCollection`
+
+## `PropertyChangedRouting`
+
+## `PropertyChangedDependencies`
