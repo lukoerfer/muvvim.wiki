@@ -1,1 +1,1 @@
-Welcome to the Wiki of mUvvIm!
+Welcome to the Wiki of MuVViM!
