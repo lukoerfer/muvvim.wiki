@@ -1,1 +1,1 @@
-Welcome to the Wiki of MvvmUtil!
+Welcome to the Wiki of mUvvIm!
