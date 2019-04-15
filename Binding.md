@@ -1,4 +1,4 @@
-Inside the `MvvmUtil.Binding` namespace classes that somehow alter or simplify WPF bindings are defined. Right now, only one class is provided, called ...
+Inside the `MvvmUtil.Binding` namespace classes that somehow alter or simplify WPF bindings are defined.
 
 ## `ParentBinding`
 The motivation to use a `ParentBinding` can be found when trying to access properties of a general scope inside the context of a container item. The general solution to such a problem may look similar to this:
