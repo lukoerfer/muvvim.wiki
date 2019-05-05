@@ -1,4 +1,4 @@
-WPF is heavily based on the `PropertyChanged` event. All MuVViM classes regarding this special event are managed inside the `MvvmUtil.PropertyChanged` namespace.
+WPF is heavily based on the `PropertyChanged` event. All MuVViM classes regarding this special event are managed inside the `Muvvim.PropertyChanged` namespace.
 
 ## `ItemObservableCollection`
 
